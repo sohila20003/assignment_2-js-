@@ -1,0 +1,20 @@
+Hello from chunk 1
+This is a test file
+Node.js streams are powerful
+This file is just for testing
+Hello from chunk 1
+This is a test file
+Node.js streams are powerful
+This file is just for testing
+Hello from chunk 1
+This is a test file
+Node.js streams are powerful
+This file is just for testing
+Hello from chunk 1
+This is a test file
+Node.js streams are powerful
+This file is just for testing
+Hello from chunk 1
+This is a test file
+Node.js streams are powerful
+This file is just for testing
